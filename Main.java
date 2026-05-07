@@ -8,7 +8,6 @@ public class Main {
         janela.setSize(900, 800);
         janela.setLayout(null);
 
-
         JLabel label = new JLabel("Senha:");
         label.setBounds(400, 40, 150, 40);
 
@@ -37,7 +36,7 @@ public class Main {
                 JOptionPane.showMessageDialog(null, "E-mail ou senha incorretos.");
             }
         });
-
+        
         buttonLimpar.addActionListener(e -> {
             input.setText("");
             input2.setText("");
@@ -50,7 +49,6 @@ public class Main {
         janela.add(input2);
         janela.add(buttonLogin);
         janela.add(buttonLimpar);
-
         janela.setVisible(true);
     }
 }
